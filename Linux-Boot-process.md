@@ -1,1 +1,1 @@
-Welcome to the Linux wiki!
+# Stages of Linux Boot Process
